@@ -1,0 +1,57 @@
+{
+    "FS": {
+        "nom": "Foré simple",
+        "classe": 1,
+        "categorie": 1
+    },
+    "FB": {
+        "nom": "Foré boue",
+        "classe": 1,
+        "categorie": 2
+    },
+    "FTP": {
+        "nom": "Foré boue virole perdue",
+        "classe": 1,
+        "categorie": 3
+    },
+    "FTR": {
+        "nom": "Foré boue virole récupérée",
+        "classe": 1,
+        "categorie": 4
+    },
+    "barrette": {
+        "nom": "Barrette",
+        "classe": 1,
+        "categorie": 2
+    },
+    "FTC": {
+        "nom": "Foré tarière creuse",
+        "classe": 2,
+        "categorie": 6
+    },
+    "3TER": {
+        "nom": "Foré tarière creuse type 3",
+        "classe": 9,
+        "categorie": 21
+    },
+    "M1": {
+        "nom": "Micropieu type I",
+        "classe": "1bis",
+        "categorie": 17
+    },
+    "M2": {
+        "nom": "Micropieu type II",
+        "classe": "1bis",
+        "categorie": 18
+    },
+    "MIGU": {
+        "nom": "Pieu ou micropieu injecté mode IGU (III)",
+        "classe": 8,
+        "categorie": 19
+    },
+    "MIRS": {
+        "nom": "Pieu ou micropieu injecté mode IRS (IV)",
+        "classe": 8,
+        "categorie": 20
+    }
+}

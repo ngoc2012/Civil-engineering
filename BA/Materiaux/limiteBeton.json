@@ -1,0 +1,53 @@
+{
+    "Max" : {   
+        "fck": 1000.0,  
+        "sbc": 1000.0, 
+        "eb": 10.0    
+    },
+    "Min" : {
+        "fck": 0.01, 
+        "sbc": 0.01,
+        "eb": -10.0,    
+        "sb": 0.0,
+        "enrobage" : 0.0
+    },
+    "MaxWarning" : { 
+        "fck": 90.0, 
+        "sbc": 90.0, 
+        "eb": 10.0    
+    },
+    "MinWarning" : {
+        "eb": -10.0,  
+        "fck": 12.0 
+    },
+    "Unite" : {
+        "fck": "MPa",
+        "sbc": "MPa",
+        "smoy": "MPa",
+        "Eb": "GPa",
+        "eb": "%o", 
+        "ec2": "%o", 
+        "ecu2": "%o", 
+        "sb": "MPa",
+        "enrobage": "cm"
+    },
+    "Legend" : {
+        "fck": "Contrainte limite caractéristique du béton (MPa)",
+        "sbc": "Contrainte limite du béton à ELS (MPa) (BAEL et NF P 94-262 §6.4.1)",
+        "sbmoy": "Contrainte limite moyenne du béton à ELS (MPa) (NF P 94-282 §6.4.1)",
+        "Eb": "Module d'Young du béton (GPa)",
+        "eb": "Déformation du béton (%o)",
+        "ec2": "Déformation atteinte pour la contrainte maximale du béton (%o)",
+        "ecu2": "Déformation ultime du béton (%o)",
+        "sb": "Contrainte du béton (MPa)"
+    },
+    "Ref" : {
+        "fck": "NF EN 1992-1-1 - Tableau 3.1",
+        "fcm": "NF EN 1992-1-1 - Tableau 3.1",
+        "fctm": "NF EN 1992-1-1 - Tableau 3.1",
+        "fctk005": "NF EN 1992-1-1 - Tableau 3.1",
+        "Ecm": "NF EN 1992-1-1 - Tableau 3.1",
+        "n": "NF EN 1992-1-1 - Tableau 3.1 & §3.1.7(2)"
+    }
+}
+

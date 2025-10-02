@@ -1,0 +1,23 @@
+[
+{ "categorie": 1,  "argile-limons": 90 , "sable-grave": 90, "craie": 200, "marnes-et-calcaire-marneux": 170, "roche-alteree-et-fragmentee": 200},
+{ "categorie": 2,  "argile-limons": 90 , "sable-grave": 90, "craie": 200, "marnes-et-calcaire-marneux": 170, "roche-alteree-et-fragmentee": 200},
+{ "categorie": 3,  "argile-limons": 50 , "sable-grave": 50, "craie": 50, "marnes-et-calcaire-marneux": 90, "roche-alteree-et-fragmentee": null},
+{ "categorie": 4,  "argile-limons": 90 , "sable-grave": 90, "craie": 170, "marnes-et-calcaire-marneux": 170, "roche-alteree-et-fragmentee": null},
+{ "categorie": 5,  "argile-limons": 90 , "sable-grave": null, "craie": null, "marnes-et-calcaire-marneux": null, "roche-alteree-et-fragmentee": null},
+{ "categorie": 6,  "argile-limons": 90 , "sable-grave": 170, "craie": 200, "marnes-et-calcaire-marneux": 200, "roche-alteree-et-fragmentee": 200},
+{ "categorie": 7,  "argile-limons": 130, "sable-grave": 200, "craie": 170, "marnes-et-calcaire-marneux": 170, "roche-alteree-et-fragmentee": null},
+{ "categorie": 8,  "argile-limons": 50 , "sable-grave": 90, "craie": 90, "marnes-et-calcaire-marneux": 90, "roche-alteree-et-fragmentee": null},
+{ "categorie": 9,  "argile-limons": 130, "sable-grave": 130, "craie": 90, "marnes-et-calcaire-marneux": 90, "roche-alteree-et-fragmentee": null},
+{ "categorie": 10, "argile-limons": 170, "sable-grave": 260, "craie": 200, "marnes-et-calcaire-marneux": 200, "roche-alteree-et-fragmentee": null},
+{ "categorie": 11, "argile-limons": 90 , "sable-grave": 130, "craie": 260, "marnes-et-calcaire-marneux": 200, "roche-alteree-et-fragmentee": null},
+{ "categorie": 12, "argile-limons": 90 , "sable-grave": 90, "craie": 50, "marnes-et-calcaire-marneux": 90, "roche-alteree-et-fragmentee": null},
+{ "categorie": 13, "argile-limons": 90 , "sable-grave": 50, "craie": 50, "marnes-et-calcaire-marneux": 90, "roche-alteree-et-fragmentee": 90},
+{ "categorie": 14, "argile-limons": 90 , "sable-grave": 130, "craie": 50, "marnes-et-calcaire-marneux": 90, "roche-alteree-et-fragmentee": 90},
+{ "categorie": 15, "argile-limons": 200, "sable-grave": 380, "craie": 320, "marnes-et-calcaire-marneux": 320, "roche-alteree-et-fragmentee": 320},
+{ "categorie": 16, "argile-limons": 90 , "sable-grave": 50, "craie": 50, "marnes-et-calcaire-marneux": 90, "roche-alteree-et-fragmentee": 90},
+{ "categorie": 17, "argile-limons": 90 , "sable-grave": 90, "craie": 200, "marnes-et-calcaire-marneux": 170, "roche-alteree-et-fragmentee": 200},
+{ "categorie": 18, "argile-limons": 90 , "sable-grave": 90, "craie": 200, "marnes-et-calcaire-marneux": 170, "roche-alteree-et-fragmentee": 200},
+{ "categorie": 19, "argile-limons": 200, "sable-grave": 380, "craie": 320, "marnes-et-calcaire-marneux": 320, "roche-alteree-et-fragmentee": 320},
+{ "categorie": 20, "argile-limons": 200, "sable-grave": 440, "craie": 440, "marnes-et-calcaire-marneux": 440, "roche-alteree-et-fragmentee": 500},
+{ "categorie": 21, "argile-limons": 100, "sable-grave": 200, "craie": 200, "marnes-et-calcaire-marneux": 200, "roche-alteree-et-fragmentee": 200}
+]

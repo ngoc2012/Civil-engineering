@@ -1,0 +1,24 @@
+[
+    {"categorie": 1,  "argile-limons":  1.10,   "sable-grave":  1.00,   "craie":    1.80,   "marnes-et-calcaire-marneux":   1.50,   "roche-alteree-et-fragmentee": 1.60},
+    {"categorie": 2,  "argile-limons":  1.25,   "sable-grave":  1.40,   "craie":    1.80,   "marnes-et-calcaire-marneux":   1.50,   "roche-alteree-et-fragmentee": 1.60},
+    {"categorie": 3,  "argile-limons":  0.70,   "sable-grave":  0.60,   "craie":    0.50,   "marnes-et-calcaire-marneux":   0.90,   "roche-alteree-et-fragmentee": 0.00},
+    {"categorie": 4,  "argile-limons":  1.25,   "sable-grave":  1.40,   "craie":    1.70,   "marnes-et-calcaire-marneux":   1.40,   "roche-alteree-et-fragmentee": 0.00},
+    {"categorie": 5,  "argile-limons":  1.30,   "sable-grave":  0.00,   "craie":    0.00,   "marnes-et-calcaire-marneux":   0.00,   "roche-alteree-et-fragmentee": 0.00},
+    {"categorie": 6,  "argile-limons":  1.50,   "sable-grave":  1.80,   "craie":    2.10,   "marnes-et-calcaire-marneux":   1.60,   "roche-alteree-et-fragmentee": 1.60},
+    {"categorie": 7,  "argile-limons":  1.90,   "sable-grave":  2.10,   "craie":    1.70,   "marnes-et-calcaire-marneux":   1.70,   "roche-alteree-et-fragmentee": 0.00},
+    {"categorie": 8,  "argile-limons":  0.60,   "sable-grave":  0.60,   "craie":    1.00,   "marnes-et-calcaire-marneux":   0.70,   "roche-alteree-et-fragmentee": 0.00},
+    {"categorie": 9,  "argile-limons":  1.10,   "sable-grave":  1.40,   "craie":    1.00,   "marnes-et-calcaire-marneux":   0.90,   "roche-alteree-et-fragmentee": 0.00},
+    {"categorie": 10, "argile-limons":  2.00,   "sable-grave":  2.10,   "craie":    1.90,   "marnes-et-calcaire-marneux":   1.60,   "roche-alteree-et-fragmentee": 0.00},
+    {"categorie": 11, "argile-limons":  1.20,   "sable-grave":  1.40,   "craie":    2.10,   "marnes-et-calcaire-marneux":   1.00,   "roche-alteree-et-fragmentee": 0.00},
+    {"categorie": 12, "argile-limons":  0.80,   "sable-grave":  1.20,   "craie":    0.40,   "marnes-et-calcaire-marneux":   0.90,   "roche-alteree-et-fragmentee": 0.00},
+    {"categorie": 13, "argile-limons":  1.20,   "sable-grave":  0.70,   "craie":    0.50,   "marnes-et-calcaire-marneux":   1.00,   "roche-alteree-et-fragmentee": 1.00},
+    {"categorie": 14, "argile-limons":  1.10,   "sable-grave":  1.00,   "craie":    0.40,   "marnes-et-calcaire-marneux":   1.00,   "roche-alteree-et-fragmentee": 0.90},
+    {"categorie": 15, "argile-limons":  2.70,   "sable-grave":  2.90,   "craie":    2.40,   "marnes-et-calcaire-marneux":   2.40,   "roche-alteree-et-fragmentee": 2.40},
+    {"categorie": 16, "argile-limons":  0.90,   "sable-grave":  0.80,   "craie":    0.40,   "marnes-et-calcaire-marneux":   1.20,   "roche-alteree-et-fragmentee": 1.20},
+    {"categorie": 17, "argile-limons":  1.10,   "sable-grave":  1.00,   "craie":    1.80,   "marnes-et-calcaire-marneux":   1.50,   "roche-alteree-et-fragmentee": 1.60},
+    {"categorie": 18, "argile-limons":  1.10,   "sable-grave":  1.00,   "craie":    1.80,   "marnes-et-calcaire-marneux":   1.50,   "roche-alteree-et-fragmentee": 1.60},
+    {"categorie": 19, "argile-limons":  2.70,   "sable-grave":  2.90,   "craie":    2.40,   "marnes-et-calcaire-marneux":   2.40,   "roche-alteree-et-fragmentee": 2.40},
+    {"categorie": 20, "argile-limons":  3.40,   "sable-grave":  3.80,   "craie":    3.10,   "marnes-et-calcaire-marneux":   3.10,   "roche-alteree-et-fragmentee": 3.10},
+    {"categorie": 21, "argile-limons":  2.00,   "sable-grave":  2.10,   "craie":    2.10,   "marnes-et-calcaire-marneux":   1.60,   "roche-alteree-et-fragmentee": 1.60}
+]
+

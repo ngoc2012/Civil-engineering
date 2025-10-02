@@ -1,0 +1,28 @@
+{
+    "QP": {
+        "COMP": 0.0,
+        "TRAC": 0.0
+    },
+    "FREQ": {
+        "COMP": 0.0,
+        "TRAC": 0.0
+    },
+    "CARA": {
+        "COMP": 0.0,
+        "TRAC": 0.0
+    },
+    "FOND": {
+        "COMP": 0.0,
+        "TRAC": 0.0,
+        "GEO/STR1": 0.0,
+        "GEO/STR2": 0.0,
+        "UPL": 0.0
+    }, 
+    "ACC": {
+        "COMP": 0.0,
+        "TRAC": 0.0,
+        "GEO/STR1": 0.0,
+        "GEO/STR2": 0.0,
+        "UPL": 0.0
+    }
+}

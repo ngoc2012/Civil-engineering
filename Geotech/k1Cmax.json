@@ -1,0 +1,11 @@
+[
+    { "classe": 1, "Cmax": 35.0, "k1": 1.3},
+    { "classe": 2, "Cmax": 30.0, "k1": 1.35},
+    { "classe": 3, "Cmax": 35.0, "k1": 1.3},
+    { "classe": 4, "Cmax": 35.0, "k1": 1.3},
+    { "classe": 5, "Cmax": null, "k1": null},
+    { "classe": 6, "Cmax": null, "k1": null},
+    { "classe": 7, "Cmax": null, "k1": null},
+    { "classe": 8, "Cmax": null, "k1": null},
+    { "classe": 9, "Cmax": 40.0, "k1": 1.15}
+]

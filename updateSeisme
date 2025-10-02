@@ -1,0 +1,11 @@
+# -*- coding: utf-8 -*-
+
+def updateSeisme(filename, rido):
+
+    with open(rido, encoding='latin-1') as f:
+        i = 0
+        for line in f:
+            lines.append(line)
+
+    with open(rido, "w", encoding='latin-1') as f:
+    	f.write(txt)

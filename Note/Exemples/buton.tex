@@ -1,0 +1,218 @@
+\documentclass[a4paper,12pt]{article}
+% Preamble
+
+\usepackage{ebgaramond}		% Font garamond
+\usepackage{graphicx}		% Insert figure
+\usepackage{color, colortbl}	% Background color in table
+\usepackage{multirow}		% Merge row in table
+\usepackage{lscape}			% Produce landscape pages in a (mainly) portrait document.
+%\usepackage{rotating}		% Rotate table
+%\usepackage{adjustbox}
+\usepackage{flafter} 			% Allow the figure to appear mid-page
+\usepackage{python}
+
+\definecolor{Gray}{gray}{0.9}
+
+\setlength{\hoffset}{-18pt}         
+\setlength{\oddsidemargin}{0pt} % Marge gauche sur pages impaires
+\setlength{\evensidemargin}{9pt} % Marge gauche sur pages paires
+\setlength{\marginparwidth}{54pt} % Largeur de note dans la marge
+\setlength{\textwidth}{481pt} % Largeur de la zone de texte (17cm)
+\setlength{\voffset}{-18pt} % Bon pour DOS
+\setlength{\marginparsep}{7pt} % Séparation de la marge
+\setlength{\topmargin}{0pt} % Pas de marge en haut
+\setlength{\headheight}{13pt} % Haut de page
+\setlength{\headsep}{10pt} % Entre le haut de page et le texte
+\setlength{\footskip}{27pt} % Bas de page + séparation
+\setlength{\textheight}{708pt} % Hauteur de la zone de texte (25cm)
+
+
+\usepackage{sectsty}% http://ctan.org/pkg/sectsty
+\usepackage{titlecaps}% http://ctan.org/pkg/titlecaps
+
+\begin{document}
+
+\title{Note de calculs des butons}
+\author{NGUYEN Minh Ngoc}
+\date{\today}
+%\maketitle
+
+
+\pagenumbering{roman}
+\tableofcontents
+\newpage
+\pagenumbering{arabic}
+
+\sectionfont{\MakeUppercase}
+\section{Introduction}
+\python{var1}
+Cette note est pour objet de justifier le système d’appui horizontal requis pour maintenir les parois moulées de 82 cm dans le cadre du projet de réalisation d’une écluse permettant d’accéder au futur port fluvial à réaliser à l’Isle Adam (95290).\\
+Le système de butonnage est constitué d’un lit de butons métalliques provisoires fixé sur les parois moulées aux niveaux 24.75 NGF et 25.50 NGF.\\
+Les justifications techniques présentées dans cette note couvrent la vérification des butons métalliques au flambement et la vérification des connections composées de platines, boulons, soudure et cornière. \\
+Les efforts repris par les butons métalliques sont obtenus pour chaque coupe de calcul des différents modèles effectués sur le logiciel RIDO 4.20.
+
+\sectionfont{\MakeUppercase}
+\section{Références}
+Note d’hypothèses générales et ses références
+
+\sectionfont{\MakeUppercase}
+\section{Géométrie}
+\subsection{Principe de butonnage}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=1\textwidth]{C:/Users/mnnguyen/Desktop/Projets/ISLE ADAM/Butons/planButonnage.png}
+\caption{Plan de butonnage}
+\label{image-myimage}
+\end{figure}
+
+\sectionfont{\MakeUppercase}
+\section{Hypothèses de calcul}
+\subsection{Hypothèses des matériaux}
+
+\begin{itemize}
+\item Les tubes, les bêches et les platines sont en acier S355,
+\item Les tiges sont des tiges filetées de classe 8.8 (limite d’élasticité 640MPa et limite de rupture de 800MPa),
+\item Le mortier sans retrait de classe C45/50,
+\item Le béton de la paroi moulée de classe C35/45
+\end{itemize}
+
+\subsection{Hypothèses de charges}
+\subsubsection{Poussées horizontales des parois}
+Les poussées des parois reprises par les butons sont présentées dans les notes de calculs relatives à la coupe de calcul.
+
+\subsubsection{Poussées horizontales des parois}
+Les butons sont comprimés des deux extrémités par les efforts horizontaux résultants des deux modèles de calcul à droite et à gauche dans chaque buton. Les directions et les forces appliquées sont illustrées dans la figure ci-dessous. La référence est définie par rapport à un observateur placé à l’intérieur de la fouille et regardant en direction des butons.
+
+\begin{figure}[h]
+\centering
+\includegraphics[scale=0.35]{C:/Users/mnnguyen/OneDrive/Luclak/References/Butons/schemaEffortsButons.png}
+\caption{Schéma de calcul des efforts dans les butons}
+\label{image-myimage}
+\end{figure}
+
+Les efforts normaux $N_d$ et $N_g$ repris par les butons correspondent aux réactions totales obtenues comme suit :
+$$N_g = e_g * p_g$$
+$$N_d = e_d * p_d$$
+
+Avec :
+\begin{itemize}
+\item $e_g$, $e_d$ : la largeur d’influence en m reprise par les butons de chaque côté, égale à l’espacement entre butons en général.
+\item $p_g$, $p_d$ : Réactions horizontales au droit de l’appui obtenues des modèles de paroi moulée effectuées pour chaque coupes de calcul. Elles sont résumées dans le tableau ci-dessus.
+\end{itemize}
+
+L’effort axial maximal repris par les butons est calculé comme suit :
+$$F = Max (F_g, F_d)$$
+Avec :
+\begin{itemize}
+\item $F_g = N_g / sin(\alpha_g)$,
+\item $F_d = N_d / sin(\alpha_d)$,
+\item $\alpha_g$ et $\alpha_d$ : Angles à l’intérieur de la fouille formés par le buton et le plan de la paroi moulée.
+\end{itemize}
+
+Les efforts tangentiels appliqués au droit des connections sont calculés à partir des efforts axiaux déterminés comme suit :
+$$T_g = F * cos(\alpha_g)$$
+$$T_d = F * cos(\alpha_d)$$
+Les efforts normaux au droit des connections sont recalculés de nouveau à partir de l’effort axial maximal comme suit :
+$$N_g = F * sin(\alpha_g)$$
+$$N_d = F * sin(\alpha_d)$$
+
+Les valeurs des efforts axiaux, tangentiels et normaux pour chaque buton sont données dans le tableau dans la page suivante.
+
+\pagebreak
+\begin{landscape}
+
+\begin{table}
+\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|}
+\hline
+\multirow{4}{*}{N°} & \multicolumn{7}{|c|}{Butons} & \multicolumn{11}{|c|}{Efforts dans les butons} \\ 
+\cline{2-19}
+ & \multirow{2}{*}{L} & \multicolumn{2}{|c|}{Panneau} & \multicolumn{2}{|c|}{Angle} & \multicolumn{2}{|c|}{Influence} & \multicolumn{2}{|c|}{Réaction RIDO} & \multicolumn{2}{|c|}{Rigidité RIDO} & \multicolumn{2}{|c|}{Normaux} & \multicolumn{3}{|c|}{Axials} & \multicolumn{2}{|c|}{Cisaillement} \\
+\cline{3-19}
+ & & G & d & $\alpha_g$ & $\alpha_d$ & $e_g$ & $e_d$ & $p_g$ & $p_d$ & $K_g$ &  $K_d$ & $N_g$ & $N_d$ & $F_g$ & $F_d$ & $F_{max}$ & $T_g$ & $T_d$ \\
+
+ & (m) & G & d & ($°$) & ($°$) & ($m$) & ($m$) & ($t/m$) & ($t/m$) & ($t/m^2$) & ($t/m^2$) & ($t$) & ($t$) & ($t$) & ($t$) & ($t$) & ($t$) & ($t$) \\
+\hline
+B101 & $6.755$ & $2$ & $19$ & $90.6$ & $89.4$ & $5.27$ & $4.79$ & $29.97$ & $29.97$ & $14934$ & $14934$ & $158$ & 144 & 158 & 144 & 158 & 2 & 2 \\
+\hline
+\rowcolor{Gray}
+B101 & 6.755 & 2 & 19 & 90.6 & 89.4 & 5.27 & 4.79 & 29.97 & 29.97 & 14934 & 14934 & 158 & 144 & 158 & 144 & 158 & 2 & 2 \\
+
+\hline
+\end{tabular}
+\caption{Efforts dans les butons dus à la poussée des parois}
+\label{table:kysymys}
+\end{table}
+
+\end{landscape}
+\pagebreak
+
+\section{Justification des butons}
+\subsection{Sollicitations totales dans les butons}
+\begin{tabular}{lll}
+$f_y = 355 MPa$	& $\varepsilon^2 = 0.66$	& (1): classe	\\
+$fu = 510 MPa$		& $E = 210000 MPa$		&			\\
+\end{tabular}
+
+\begin{table}[htp]
+\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|}
+\hline
+\multirow{4}{*}{N°} & \multicolumn{7}{|c|}{Sections tubes} & \multicolumn{4}{|c|}{Efforts butons totaux} & \multicolumn{3}{|c|}{Vérification des} \\ 
+ & & & & & & & & \multicolumn{4}{|c|}{pondérés} & \multicolumn{3}{|c|}{rigidités ($t/m^2$)} \\ 
+\cline{2-15}
+ & & d & t & A & Poids & $d/t/\varepsilon^2$ & (1) & $F_x$ & $F_y$ & Fz & My & Rg & Rd & Vérif \\
+ & & (mm) & (mm) & (cm²) & (kg/m) & & & (t) & (t) & (t) & (tm) & & & \\
+\hline
+B101 & C508x10 & 508.0 & 10.0 & 156.5 & 123 & 76.97 & 3 & 213.2 & 0.0 & 0.6 & 0.9 & 18456 & 20306 & OK \\
+\hline
+\rowcolor{Gray}
+B101 & C508x10 & 508.0 & 10.0 & 156.5 & 123 & 76.97 & 3 & 213.2 & 0.0 & 0.6 & 0.9 & 18456 & 20306 & OK \\
+\hline
+\end{tabular}
+\caption{Efforts totaux}
+\label{table:kysymys}
+\end{table}
+
+\pagebreak
+\subsection{Exemple d'un calcul détaillé}
+\subsubsection{Matériaux}
+
+\begin{tabular}{lll}
+$f_y = 355MPa$			&	&\\
+$\gamma_{M1} = 1.0$	&	&\\
+\end{tabular}
+
+\pagebreak
+
+\section{Justification des platines}
+\subsection{Principe de vérification}
+
+Nous considérons la platine comme une semelle soumise à une contrainte uniforme égale à :
+$$p_u = 1,35 * N / ( H_p x L_p )$$
+Nous vérifions la platine à traverse 3 sections critiques :
+\begin{itemize}
+\item Section 1 : section à 45° à traverse le tige (section réduite, a = 150mm)
+Contrainte maximale :
+$$F = p_u * a^2/2$$
+$$M = a/ 3 \sqrt{2} * F = p_u a^3 / (6 \sqrt{2})$$
+$$\sigma_1 = \frac{M} {W_pl} = \frac{ p_u (a^3 /(6 \sqrt{2}) ) }  { (a \sqrt{2}-d_t) * {t_p}^2/4 } = \frac { p_u (2 a^3 / 3 \sqrt{2}) } { (a \sqrt{2}-d_t) * {t_p}^2 }$$
+
+\item Section 2 : section à 45° tangente à l’extrémité de la tube :
+Contrainte maximale :  
+$$\sigma_2 = \frac{M} {W_pl} =\frac { p_u (a^3 /(6 \sqrt{2}) ) } { a \sqrt{2} * {t_p}^2/4 } = \frac { p_u a^2 } { 3 {t_p}^2 }$$
+
+\item Section 3 : section verticale à l’extrémité de la tube
+Contrainte maximale :  
+$$\sigma_3 = \frac{M} {W_pl} = \frac { p_u*H_p*a^2/2 } { (H_p * {t_p}^2/4 } = \frac { 2p_u a^2 } { {t_p}^2 }$$
+
+\begin{figure}[h]
+\centering
+\includegraphics[scale=0.5]{C:/Users/mnnguyen/OneDrive/Luclak/References/Butons/schemaVerifPlatine.png}
+\caption{Schéma de vérification de la platine}
+\label{image-myimage}
+\end{figure}
+
+\end{itemize}
+
+
+\end{document}

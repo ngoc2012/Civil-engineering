@@ -1,0 +1,5 @@
+{
+    "a": {"argile-limons": 0.003, "sable-grave": 0.010, "craie": 0.007, "marnes-et-calcaire-marneux": 0.008, "roche-alteree-et-fragmentee": 0.010},
+    "b": {"argile-limons": 0.040, "sable-grave": 0.060, "craie": 0.070, "marnes-et-calcaire-marneux": 0.080, "roche-alteree-et-fragmentee": 0.080},
+    "c": {"argile-limons": 3.500, "sable-grave": 1.200, "craie": 1.300, "marnes-et-calcaire-marneux": 3.000, "roche-alteree-et-fragmentee": 3.000}
+}

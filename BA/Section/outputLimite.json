@@ -1,0 +1,18 @@
+{
+    "Unite" : {
+        "eaMin" : "%o",
+        "ebMax" : "%o",
+        "fa" : "MPa",
+        "faMin" : "MPa",
+        "faMax" : "MPa",
+        "fbMax" : "MPa"
+    },
+    "Legend" : {
+        "faMin" : "Contraine minimale des aciers (MPa)",
+        "faMax" : "Contraine maximale des aciers (MPa)",
+        "fbMax" : "Contraine maximale du béton (MPa)", 
+        "fbMoy" : "Contraine moyenne du béton (MPa)",
+        "eaMin" : "Défomation maximale des armatures (%o)",
+        "ebMax" : "Défomation maximale du béton (%o)"
+    }
+}

@@ -1,0 +1,42 @@
+{
+    "Max" : {
+        "ea": 100.0,  
+        "saELS": 1000.0
+    },
+    "Min" : {
+        "Ea": 0.0,
+        "ea": -100.0,
+        "saELS": 0.0
+    },
+    "MaxWarning" : {
+        "fyk": 1000.0,
+        "ea": 10.0
+    },
+    "MinWarning" : {
+        "ea": -10.0  
+    },
+    "Unite" : {
+        "fyk": "MPa",
+        "fyd": "MPa",
+        "Ea": "GPa",
+        "ea": "%o",   
+        "euk": "%o", 
+        "eud": "%o", 
+        "saELS": "MPa"
+    },
+    "Legend" : {
+        "fyk": "Contrainte limite élastique d'acier (MPa)",
+        "Ea": "Module d'Young d'acier (GPa)",
+        "ea": "Déformation d'acier (%o)",
+        "euk": "Valeur caractéristique de la déformation relative sous charge maximale d'acier (%o)",
+        "eud": "Limite de déformation d'acier (%o)",
+        "saELS": "Contrainte limite d'acier à l'ELS (MPa)",
+        "k": "k = (ft/fk)k"
+    },
+    "Ref" : {
+        "fyk": "",   
+        "ea": "%o", 
+        "k": "NF EN 1992-1-1 - Tableau C.1",
+        "euk": "NF EN 1992-1-1 - Tableau C.1"
+    }
+}
